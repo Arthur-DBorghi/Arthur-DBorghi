@@ -13,7 +13,7 @@ Currently doing an MBA in Information Security, so expect a few security side pr
   [Try the dashboard with a sample report](https://hashscan-painel.arthur-defborghi.workers.dev/#exemplo).
   Code going public soon.
 - **Aporte**: my own investment tracker, because spreadsheets were getting out of hand.
-  Work in progress.
+  Still a work in progress.
 
 ## Usually working with
 JavaScript · Python · PowerShell · Microsoft Graph · Cloudflare Workers · Playwright · GitHub Actions
